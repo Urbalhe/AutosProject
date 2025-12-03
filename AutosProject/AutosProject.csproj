@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="acetrack.jpg" />
+    <None Remove="audirs6-removebg-preview.png" />
+    <None Remove="audi_a2-removebg-preview.png" />
+    <None Remove="mondejó-removebg-preview.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="acetrack.jpg" />
+    <Resource Include="audirs6-removebg-preview.png" />
+    <Resource Include="audi_a2-removebg-preview.png" />
+    <Resource Include="mondejó-removebg-preview.png" />
+  </ItemGroup>
+
+</Project>
